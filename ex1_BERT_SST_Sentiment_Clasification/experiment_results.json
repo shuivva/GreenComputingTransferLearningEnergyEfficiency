@@ -1,0 +1,17 @@
+{
+  "model": "bert-base-uncased",
+  "task": "SST-2 Sentiment Classification",
+  "method": "Transfer Learning (Fine-tuning)",
+  "train_samples": 2000,
+  "epochs": 3,
+  "duration_sec": 81.45,
+  "duration_min": 1.3575,
+  "energy_kwh": 0.001311,
+  "co2_kg": 0.000306,
+  "co2_grams": 0.3055,
+  "co2_lbs": 0.000674,
+  "train_loss": 0.3266,
+  "val_accuracy": 0.892,
+  "val_f1_score": 0.892,
+  "val_loss": 0.3867
+}

@@ -1,0 +1,8 @@
+Metric,Training from Scratch (Literature),Transfer Learning (Our Run),Reduction Factor
+CO₂ Emitted,"652.0 kg  (~1,438 lbs)",0.000306 kg  (0.306 g),"🌿 2,130,719× less CO₂"
+Energy Consumed,"2,800 kWh",0.001311 kWh,"⚡ 2,135,774× less energy"
+Training Duration,"~4 days (5,760 min)",1.36 min,"⏱️  4,243× faster"
+Hardware Required,64 Google TPUs,1× GPU (Free Colab T4),✅ Consumer GPU
+Training Data Needed,3.3 Billion words,"2,000 labeled samples","📉 1,650,000× less data"
+Approximate Cost,"~$6,912 USD",~$0.01 USD (free tier = $0),"💰 691,200× cheaper"
+Model Accuracy (SST-2),93.5%,89.20%,✅ Comparable

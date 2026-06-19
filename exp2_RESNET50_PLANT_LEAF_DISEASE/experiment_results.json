@@ -1,0 +1,31 @@
+{
+  "model": "ResNet-50",
+  "task": "Plant Disease Classification (5 classes)",
+  "method": "Transfer Learning (Frozen Backbone)",
+  "train_samples": 800,
+  "val_samples": 200,
+  "epochs": 10,
+  "duration_sec": 52.35,
+  "duration_min": 0.8725,
+  "energy_kwh": 0.001797,
+  "co2_kg": 0.000419,
+  "co2_grams": 0.4188,
+  "co2_lbs": 0.00092325,
+  "best_val_accuracy": 0.99,
+  "scratch_co2_kg": 62.1,
+  "scratch_energy_kwh": 270.0,
+  "scratch_duration_min": 5400,
+  "co2_reduction_factor": 148288.0,
+  "time_reduction_factor": 6189.0,
+  "energy_reduction_factor": 150222.0,
+  "reference_scratch": "He et al. 2016 + Patterson 2021",
+  "emissions_source": "(measured by CodeCarbon)",
+  "class_names": [
+    "Orange___Haunglongbing_(Citrus_greening)",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Soybean___healthy",
+    "Peach___Bacterial_spot",
+    "Tomato___Bacterial_spot"
+  ],
+  "run_date": "2026-05-09 07:11:47"
+}

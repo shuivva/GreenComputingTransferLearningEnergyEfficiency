@@ -1,0 +1,13 @@
+Metric,From Scratch,Transfer Learning,Reduction
+CO₂ Emitted,18.6 kg (41.0 lbs),0.5275 g (0.000528 kg),"🌿 35,260× less"
+Energy Consumed,24.0 kWh,0.002264 kWh,"⚡ 10,601× less"
+Training Duration,"~4,800 min (~80 hours)",4.84 min,⏱️  991× faster
+Hardware,TPU/GPU cluster,1× Free Colab T4 GPU,✅ Consumer GPU
+Training Images,ImageNet 1.28M images,"2,000 X-ray images",📉 640× less data
+Params Trained,"3,504,872 (all)","328,450 (head only)",🧠 10× fewer
+Approx. Cost,~$280 USD,~$0 (free Colab),💰 280× cheaper
+Accuracy,71.8% (ImageNet top-1),85.74% (X-Ray test set),✅ Medical-grade
+AUC-ROC,N/A (classification report),0.9017,🩺 Clinical metric
+Sensitivity,N/A,85.38% (pneumonia detected),🩺 Critical clinical
+Specificity,N/A,86.32% (normal identified),🩺 Clinical metric
+Reference,Howard et al. 2017 + Patterson 2021,This Experiment (Measured),

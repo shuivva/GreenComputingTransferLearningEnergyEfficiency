@@ -1,0 +1,10 @@
+Metric,From Scratch,Transfer Learning,Reduction
+CO₂ Emitted,"652.0 kg (~1,435 lbs)",0.2570 g  (0.000257 kg),"🌿 2,536,761× less"
+Energy Consumed,"1,680 kWh",0.001103 kWh,"⚡ 1,522,990× less"
+Training Duration,"~2,880 min (~2 days)",1.71 min,"⏱️  1,683× faster"
+Hardware,8× V100 GPUs,1× Free Colab T4 GPU,✅ Consumer GPU
+Training Data,BookCorpus + Wikipedia (3.3B words),"3,000 labeled reviews","📉 1,100,000× less"
+Model Params,"66,362,880 (all)","66,955,010  (fine-tuned)",🧠 Same arch
+Accuracy (Val),92.1% (reported),86.50% (measured),✅ Competitive
+Cost (est.),"~$4,000+ USD",~$0 (free Colab),💰 ~∞× cheaper
+Reference,Sanh et al. 2019 arXiv:1910.01108,This Experiment,
